@@ -1,0 +1,35 @@
+# --- UNITY IGNORES ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+# Keep meta files (Crucial for Unity)
+!*.meta
+
+# --- PYTHON IGNORES ---
+# Virtual environments
+venv/
+env/
+.env
+# Compiled python files
+__pycache__/
+*.py[cod]
+
+# --- YOUR SPECIFIC EXCLUSIONS ---
+# Ignore heavy Keras models anywhere in the repo
+*.keras
+*.h5
+*.zip
+*.rar
+
+# --- XML FIX ---
+# Only ignore XML files inside the Python folder structure.
+Python_AutoRobo_2025-3/**/*.xml
+
+# --- IMAGE/DATASET EXCLUSIONS ---
+Python_AutoRobo_2025-3/Unidad2/CNN/F01_Training/
+Python_AutoRobo_2025-3/Unidad2/CNN/F02_Validation/
+Python_AutoRobo_2025-3/Unidad2/CNN/F03_Testing/

@@ -1,0 +1,22 @@
+Controlador por voz para un Aire Acondicionado
+
+
+COMANDO -> ACCION SUJETO LUGAR |
+		   ACCION SUJETO LUGAR VALOR
+
+ACCION -> enciende | apaga | establece | incrementa | disminuye
+
+SUJETO -> clima
+
+LUGAR  -> sala | cuarto
+
+VALOR  -> NUMERO
+
+NUMERO -> [1-9][0-9]*
+
+Ejemplos:
+	enciende el clima de la sala
+	apaga el clima del cuarto
+	establece el clima de la sala en 24
+	incrementa el clima del cuarto en 3 grados
+	disminuye el clima de la sala en 1 grado
